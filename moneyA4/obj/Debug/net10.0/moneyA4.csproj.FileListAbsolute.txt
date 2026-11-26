@@ -1,0 +1,14 @@
+/home/vighnesh/dotnet/moneyA4/bin/Debug/net10.0/moneyA4
+/home/vighnesh/dotnet/moneyA4/bin/Debug/net10.0/moneyA4.deps.json
+/home/vighnesh/dotnet/moneyA4/bin/Debug/net10.0/moneyA4.runtimeconfig.json
+/home/vighnesh/dotnet/moneyA4/bin/Debug/net10.0/moneyA4.dll
+/home/vighnesh/dotnet/moneyA4/bin/Debug/net10.0/moneyA4.pdb
+/home/vighnesh/dotnet/moneyA4/obj/Debug/net10.0/moneyA4.GeneratedMSBuildEditorConfig.editorconfig
+/home/vighnesh/dotnet/moneyA4/obj/Debug/net10.0/moneyA4.AssemblyInfoInputs.cache
+/home/vighnesh/dotnet/moneyA4/obj/Debug/net10.0/moneyA4.AssemblyInfo.cs
+/home/vighnesh/dotnet/moneyA4/obj/Debug/net10.0/moneyA4.csproj.CoreCompileInputs.cache
+/home/vighnesh/dotnet/moneyA4/obj/Debug/net10.0/moneyA4.dll
+/home/vighnesh/dotnet/moneyA4/obj/Debug/net10.0/refint/moneyA4.dll
+/home/vighnesh/dotnet/moneyA4/obj/Debug/net10.0/moneyA4.pdb
+/home/vighnesh/dotnet/moneyA4/obj/Debug/net10.0/moneyA4.genruntimeconfig.cache
+/home/vighnesh/dotnet/moneyA4/obj/Debug/net10.0/ref/moneyA4.dll
