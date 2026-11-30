@@ -1,0 +1,15 @@
+/home/vighnesh/dotnet/delegateA5/obj/Debug/net10.0/delegateA5.GeneratedMSBuildEditorConfig.editorconfig
+/home/vighnesh/dotnet/delegateA5/obj/Debug/net10.0/delegateA5.AssemblyInfoInputs.cache
+/home/vighnesh/dotnet/delegateA5/obj/Debug/net10.0/delegateA5.AssemblyInfo.cs
+/home/vighnesh/dotnet/delegateA5/obj/Debug/net10.0/delegateA5.csproj.CoreCompileInputs.cache
+/home/vighnesh/dotnet/delegateA5/obj/Debug/net10.0/delegateA5.sourcelink.json
+/home/vighnesh/dotnet/delegateA5/bin/Debug/net10.0/delegateA5
+/home/vighnesh/dotnet/delegateA5/bin/Debug/net10.0/delegateA5.deps.json
+/home/vighnesh/dotnet/delegateA5/bin/Debug/net10.0/delegateA5.runtimeconfig.json
+/home/vighnesh/dotnet/delegateA5/bin/Debug/net10.0/delegateA5.dll
+/home/vighnesh/dotnet/delegateA5/bin/Debug/net10.0/delegateA5.pdb
+/home/vighnesh/dotnet/delegateA5/obj/Debug/net10.0/delegateA5.dll
+/home/vighnesh/dotnet/delegateA5/obj/Debug/net10.0/refint/delegateA5.dll
+/home/vighnesh/dotnet/delegateA5/obj/Debug/net10.0/delegateA5.pdb
+/home/vighnesh/dotnet/delegateA5/obj/Debug/net10.0/delegateA5.genruntimeconfig.cache
+/home/vighnesh/dotnet/delegateA5/obj/Debug/net10.0/ref/delegateA5.dll
