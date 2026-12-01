@@ -1,0 +1,12 @@
+/home/vighnesh/dotnet/Bankloan/Demo1/obj/Debug/net10.0/demo1.GeneratedMSBuildEditorConfig.editorconfig
+/home/vighnesh/dotnet/Bankloan/Demo1/obj/Debug/net10.0/demo1.AssemblyInfoInputs.cache
+/home/vighnesh/dotnet/Bankloan/Demo1/obj/Debug/net10.0/demo1.AssemblyInfo.cs
+/home/vighnesh/dotnet/Bankloan/Demo1/obj/Debug/net10.0/demo1.csproj.CoreCompileInputs.cache
+/home/vighnesh/dotnet/Bankloan/Demo1/obj/Debug/net10.0/demo1.sourcelink.json
+/home/vighnesh/dotnet/Bankloan/Demo1/bin/Debug/net10.0/demo1.deps.json
+/home/vighnesh/dotnet/Bankloan/Demo1/bin/Debug/net10.0/demo1.dll
+/home/vighnesh/dotnet/Bankloan/Demo1/bin/Debug/net10.0/demo1.pdb
+/home/vighnesh/dotnet/Bankloan/Demo1/obj/Debug/net10.0/demo1.dll
+/home/vighnesh/dotnet/Bankloan/Demo1/obj/Debug/net10.0/refint/demo1.dll
+/home/vighnesh/dotnet/Bankloan/Demo1/obj/Debug/net10.0/demo1.pdb
+/home/vighnesh/dotnet/Bankloan/Demo1/obj/Debug/net10.0/ref/demo1.dll
