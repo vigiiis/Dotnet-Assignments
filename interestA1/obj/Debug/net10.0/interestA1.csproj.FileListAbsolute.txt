@@ -1,0 +1,15 @@
+/home/vighnesh/dotnet/interestA1/bin/Debug/net10.0/interestA1
+/home/vighnesh/dotnet/interestA1/bin/Debug/net10.0/interestA1.deps.json
+/home/vighnesh/dotnet/interestA1/bin/Debug/net10.0/interestA1.runtimeconfig.json
+/home/vighnesh/dotnet/interestA1/bin/Debug/net10.0/interestA1.dll
+/home/vighnesh/dotnet/interestA1/bin/Debug/net10.0/interestA1.pdb
+/home/vighnesh/dotnet/interestA1/obj/Debug/net10.0/interestA1.GeneratedMSBuildEditorConfig.editorconfig
+/home/vighnesh/dotnet/interestA1/obj/Debug/net10.0/interestA1.AssemblyInfoInputs.cache
+/home/vighnesh/dotnet/interestA1/obj/Debug/net10.0/interestA1.AssemblyInfo.cs
+/home/vighnesh/dotnet/interestA1/obj/Debug/net10.0/interestA1.csproj.CoreCompileInputs.cache
+/home/vighnesh/dotnet/interestA1/obj/Debug/net10.0/interestA1.sourcelink.json
+/home/vighnesh/dotnet/interestA1/obj/Debug/net10.0/interestA1.dll
+/home/vighnesh/dotnet/interestA1/obj/Debug/net10.0/refint/interestA1.dll
+/home/vighnesh/dotnet/interestA1/obj/Debug/net10.0/interestA1.pdb
+/home/vighnesh/dotnet/interestA1/obj/Debug/net10.0/interestA1.genruntimeconfig.cache
+/home/vighnesh/dotnet/interestA1/obj/Debug/net10.0/ref/interestA1.dll
