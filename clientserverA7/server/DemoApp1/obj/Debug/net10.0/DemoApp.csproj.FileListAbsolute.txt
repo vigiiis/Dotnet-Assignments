@@ -1,0 +1,14 @@
+/home/dac28/dotnet/clientserverA7/server/DemoApp1/obj/Debug/net10.0/DemoApp.GeneratedMSBuildEditorConfig.editorconfig
+/home/dac28/dotnet/clientserverA7/server/DemoApp1/obj/Debug/net10.0/DemoApp.AssemblyInfoInputs.cache
+/home/dac28/dotnet/clientserverA7/server/DemoApp1/obj/Debug/net10.0/DemoApp.AssemblyInfo.cs
+/home/dac28/dotnet/clientserverA7/server/DemoApp1/obj/Debug/net10.0/DemoApp.csproj.CoreCompileInputs.cache
+/home/dac28/dotnet/clientserverA7/server/DemoApp1/bin/Debug/net10.0/DemoApp
+/home/dac28/dotnet/clientserverA7/server/DemoApp1/bin/Debug/net10.0/DemoApp.deps.json
+/home/dac28/dotnet/clientserverA7/server/DemoApp1/bin/Debug/net10.0/DemoApp.runtimeconfig.json
+/home/dac28/dotnet/clientserverA7/server/DemoApp1/bin/Debug/net10.0/DemoApp.dll
+/home/dac28/dotnet/clientserverA7/server/DemoApp1/bin/Debug/net10.0/DemoApp.pdb
+/home/dac28/dotnet/clientserverA7/server/DemoApp1/obj/Debug/net10.0/DemoApp.dll
+/home/dac28/dotnet/clientserverA7/server/DemoApp1/obj/Debug/net10.0/refint/DemoApp.dll
+/home/dac28/dotnet/clientserverA7/server/DemoApp1/obj/Debug/net10.0/DemoApp.pdb
+/home/dac28/dotnet/clientserverA7/server/DemoApp1/obj/Debug/net10.0/DemoApp.genruntimeconfig.cache
+/home/dac28/dotnet/clientserverA7/server/DemoApp1/obj/Debug/net10.0/ref/DemoApp.dll
